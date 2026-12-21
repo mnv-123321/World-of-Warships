@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>пароль</title>
+  <style>
+    body {
+	  background-color: lightblue;
+	  padding: 30px;
+	}
+  </style>
+  <script>
+    function checkPassword() {
+	  var password = document.getElementById("passwordBox");
+	  var passwordText = password.value;
+	  if(passwordText == "сикрет") {
+	    return true;
+	  }
+	  alert("Доступ запрещен! Неверный пароль!");
+	  return false;
+	}
+  </script>
+</head>
+<body>
+  <p style="font-size: 30pt;">ПРОВЕРКА НА БОТА</p>
+  <p>Для входа на сайт введите, пожалуйста, пароль.</p>
+  <p>Пароль:<input id="passwordBox" type="password"/></p>
+  <a href="file:///C:/Users/79130/Desktop/Coding.html/%D0%9D%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0/new%203.html"onklick="return
+    checkPassword();">
+	Жми здесь, чтобы отправить пароль и посмотреть сайт
+  </a>
+</body>
+</html>
